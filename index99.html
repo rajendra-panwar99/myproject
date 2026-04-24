@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js clocler</title>
+    <style>
+        body{
+            background-color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        h1{
+            color: #fff;
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        img{
+            width: 450px;
+            height: 350px;
+        }
+
+        h2{
+            display: block;
+            text-align: center;
+            background-color: yellow;
+            color: #000000;
+            font-size: 25px;
+            padding: 10px 50px;
+        }
+    </style>
+</head>
+<body style="display:flex; align-item:center; justify-self:center;">
+    <!-- <div class="clock-conatiner">
+        <h1 id="id1"  class="main-heading">Raju how are you<span>the code will free</span><li>raju 2</li></h1>
+    </div> -->
+    <!-- <div class="clock-conatiner-new">
+        <h2 class="test" style="color: fff;">Raju tum kaise ho </h2>
+        <button onclick="darkchange()">red backgraound</button>
+                <button onmouseover="lightchange()">yellow backgraound</button>
+    </div> -->
+<!-- 
+   https://cdn.pixabay.com/photo/2014/05/22/16/06/london-eye-351203_1280.jpg-->
+    <div class="clock-conatiner2">
+        <h1>Image changer</h1>
+        <img src="https://cdn.pixabay.com/photo/2017/05/18/21/54/london-bridge-2324875_1280.jpg">
+        <h2>Londan</h2>
+    </div>
+    <script>
+
+        let img = document.querySelector('img')
+        let h2 = document.querySelector('h2')
+        let prevSrc = img.src
+        let prevText = h2.innerText
+
+        img.addEventListener('mouseover', ()=>{
+            img.src ="https://cdn.pixabay.com/photo/2014/05/22/16/06/london-eye-351203_1280.jpg";
+            h2.innerText = 'Newyork'
+        })
+
+        img.addEventListener('mouseleave', ()=>{
+            img.src = prevSrc
+            h2.innerText = prevText
+        })
+        
+    //     setInterval(() => {
+    //         const  elemnet =  document.getElementById('id1')
+    //    /// console.log(hhii);
+    //     const time = new Date();
+    //     const option = {
+    //          timeZone:'Asia/Kolkata',
+    //          hour: '2-digit',
+    //          minute:'2-digit',
+    //          second:'2-digit'
+    //     }
+    //     elemnet.textContent = time.toLocaleString('en-us', option)
+    //     }, 1000);
+    
+
+    // let elemnet = document.querySelector('h1');
+    // console.log(elemnet);
+    // console.log('text content', elemnet.textContent);
+    // console.log('inner html', elemnet.innerHTML );
+    // console.log('innter text', elemnet.innerText)
+
+    // elemnet.style.color = "red"
+    // let h2 = document.createElement('h2')
+    //  h2.innerText = "this is my h2 text"
+    //     h2.setAttribute('class','test')
+    //  h2.setAttribute('id','test')
+    // console.log(h2);
+
+//     let darkchange = ()=> {
+// document.body.style.backgroundColor = 'yellow'
+// document.body.style.backgroundColor = 'red'
+//     } 
+
+//         let lightchange = ()=> {
+// document.body.style.backgroundColor = 'red'
+// document.body.style.backgroundColor = 'yellow'
+//     } 
+
+
+    </script>
+</body>
+</html>
